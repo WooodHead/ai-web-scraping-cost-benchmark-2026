@@ -1,0 +1,12 @@
+{
+  "source": "ScrapeMath (https://scrapemath.windseed.app)",
+  "verifiedDate": "2026-12-20",
+  "billingBasis": "annual",
+  "firecrawlTiers": [
+    { "name": "Free", "annualMonthlyUsd": 0, "includedCredits": 1000, "concurrency": 2, "extraCreditsPer5Usd": null },
+    { "name": "Hobby", "annualMonthlyUsd": 16, "includedCredits": 5000, "concurrency": 5, "extraCreditsPer5Usd": 1000 },
+    { "name": "Standard", "annualMonthlyUsd": 83, "includedCredits": 100000, "concurrency": 25, "extraCreditsPer5Usd": 2000 },
+    { "name": "Growth", "annualMonthlyUsd": 333, "includedCredits": 500000, "concurrency": 50, "extraCreditsPer5Usd": 2500 },
+    { "name": "Scale", "annualMonthlyUsd": 599, "includedCredits": 1000000, "concurrency": 100, "extraCreditsPer5Usd": 5000 }
+  ]
+}
