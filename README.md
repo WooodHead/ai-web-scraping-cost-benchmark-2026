@@ -42,3 +42,16 @@ python3 calc_breakeven.py --pages 10000 --mode json --rate 50 --hours 2
 Structured data files included in this repository:
 - `pricing-2026-12.csv`
 - `pricing-2026-12.json`
+
+## Companion 2026 Verified Benchmarks (Disclosed Partner Links)
+
+> **Disclosure:** Links below include partner links via `scrapemath.windseed.app` and `windseed.app`. If you sign up or subscribe through them, we may earn a referral fee or commission at no extra cost to you.
+
+- **Connect Internal Business Data to ChatGPT & Claude (Read-Only MCP):** [CorpusIQ 30-Day Free Trial (No Card)](https://scrapemath.windseed.app/go/corpusiq?surface=github&placement=readme) · [Verified Dec 2026 Pricing Guide](https://windseed.app/blog/corpusiq-pricing-2026-ai-business-intelligence)
+- **Full 13-Tool Pricing Benchmark (CSV + Markdown):** [Public GitHub Gist](https://gist.github.com/WooodHead/3c933dbdd9f9a7cff2b0f734857822f7)
+- **AI Support Agents:** [Chatbase vs Intercom Fin vs Tidio Lyro (2026)](https://windseed.app/blog/chatbase-vs-intercom-fin-tidio-2026-ai-support-pricing)
+- **SEO Keyword Research:** [LowFruits vs Mangools vs Semrush (2026)](https://windseed.app/blog/lowfruits-vs-mangools-semrush-2026-seo-pricing)
+- **B2B Outbound Prospecting:** [Gojiberry AI vs Apollo.io vs Clay (2026)](https://windseed.app/blog/gojiberry-vs-apollo-clay-2026-outbound-pricing)
+- **Transactional + Marketing Email:** [Mailcoach vs Resend vs Postmark (2026)](https://windseed.app/blog/mailcoach-vs-resend-postmark-2026-email-pricing)
+- **Virtual Summits & Paid Events:** [HeySummit vs Luma vs Eventbrite (2026)](https://windseed.app/blog/heysummit-vs-luma-eventbrite-2026-virtual-summit-pricing)
+- **Curated SaaS Affiliate Directory (152 programs, 44 comparisons):** [AffLedger](https://affledger.windseed.app)
