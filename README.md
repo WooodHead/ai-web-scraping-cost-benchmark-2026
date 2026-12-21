@@ -47,10 +47,11 @@ Structured data files included in this repository:
 
 > **Disclosure:** Links below include partner links via `scrapemath.windseed.app` and `windseed.app`. If you sign up or subscribe through them, we may earn a referral fee or commission at no extra cost to you.
 
+- **Bot-Free AI Meeting Notes + MCP (100% Off 1st Month Partner Offer):** [Granola](https://scrapemath.windseed.app/go/granola?surface=github&placement=readme) · [Verified Dec 2026 Pricing Guide](https://windseed.app/blog/granola-vs-fireflies-fathom-2026-ai-meeting-notes-pricing)
 - **Connect Internal Business Data to ChatGPT & Claude (Read-Only MCP):** [CorpusIQ 30-Day Free Trial (No Card)](https://scrapemath.windseed.app/go/corpusiq?surface=github&placement=readme) · [Verified Dec 2026 Pricing Guide](https://windseed.app/blog/corpusiq-pricing-2026-ai-business-intelligence)
 - **Interactive Email Cost Calculator (Mailcoach + AWS SES vs Resend vs Postmark):** [Open Email Calc](https://scrapemath.windseed.app/email-math)
 - **Interactive Client Portal Calculator (FuseBase vs Softr vs Notion):** [Open Portal Calc](https://scrapemath.windseed.app/portal-math)
-- **Full 15-Tool Pricing Benchmark (CSV + Markdown):** [Public GitHub Gist](https://gist.github.com/WooodHead/3c933dbdd9f9a7cff2b0f734857822f7)
+- **Full 16-Tool Pricing Benchmark (CSV + Markdown):** [Public GitHub Gist](https://gist.github.com/WooodHead/3c933dbdd9f9a7cff2b0f734857822f7)
 - **Agency Client Portals:** [FuseBase vs Notion vs Softr (2026)](https://windseed.app/blog/fusebase-vs-notion-softr-2026-client-portal-pricing)
 - **HIPAA & Unlimited-Submission Forms:** [MakeForms vs Typeform vs Jotform (2026)](https://windseed.app/blog/makeforms-vs-typeform-jotform-2026-form-builder-pricing)
 - **AI Support Agents:** [Chatbase vs Intercom Fin vs Tidio Lyro (2026)](https://windseed.app/blog/chatbase-vs-intercom-fin-tidio-2026-ai-support-pricing)
@@ -58,4 +59,4 @@ Structured data files included in this repository:
 - **B2B Outbound Prospecting:** [Gojiberry AI vs Apollo.io vs Clay (2026)](https://windseed.app/blog/gojiberry-vs-apollo-clay-2026-outbound-pricing)
 - **Transactional + Marketing Email:** [Mailcoach vs Resend vs Postmark (2026)](https://windseed.app/blog/mailcoach-vs-resend-postmark-2026-email-pricing)
 - **Virtual Summits & Paid Events:** [HeySummit vs Luma vs Eventbrite (2026)](https://windseed.app/blog/heysummit-vs-luma-eventbrite-2026-virtual-summit-pricing)
-- **Curated SaaS Affiliate Directory (154 programs, 48 comparisons):** [AffLedger](https://affledger.windseed.app)
+- **Curated SaaS Affiliate Directory (155 programs, 50 comparisons):** [AffLedger](https://affledger.windseed.app)
