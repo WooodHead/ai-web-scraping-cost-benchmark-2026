@@ -65,4 +65,5 @@ Structured data files included in this repository:
 - **B2B Outbound Prospecting:** [Gojiberry AI vs Apollo.io vs Clay (2026)](https://windseed.app/blog/gojiberry-vs-apollo-clay-2026-outbound-pricing)
 - **Transactional + Marketing Email:** [Mailcoach vs Resend vs Postmark (2026)](https://windseed.app/blog/mailcoach-vs-resend-postmark-2026-email-pricing)
 - **Virtual Summits & Paid Events:** [HeySummit vs Luma vs Eventbrite (2026)](https://windseed.app/blog/heysummit-vs-luma-eventbrite-2026-virtual-summit-pricing)
-- **Curated SaaS Affiliate Directory (157 programs, 52 comparisons):** [AffLedger](https://affledger.windseed.app)
+- **AI in Google Sheets & Excel:** [Numerous.ai Pricing vs DIY OpenAI Sheets Script (2026)](https://windseed.app/blog/numerous-ai-pricing-vs-openai-api-sheets-2026) · [Compare vs Granola](https://affledger.windseed.app/compare/numerous-vs-granola) · [Compare vs Promptwatch](https://affledger.windseed.app/compare/numerous-vs-promptwatch)
+- **Curated SaaS Affiliate Directory (157 programs, 59 comparisons):** [AffLedger](https://affledger.windseed.app)
