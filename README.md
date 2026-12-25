@@ -54,6 +54,7 @@ Structured data files included in this repository:
 - **Interactive Client Portal Calculator (FuseBase vs Softr vs Notion):** [Open Portal Calc](https://scrapemath.windseed.app/portal-math)
 - **Interactive Multi-Location Local SEO Calculator (Synup vs BrightLocal):** [Open Local SEO Calc](https://scrapemath.windseed.app/local-seo-math)
 - **Interactive Data Room Calculator (Papermark vs FuseBase vs Notion, 20% Off 3 Months Partner Offer):** [Open Data Room Calc](https://scrapemath.windseed.app/dataroom-math) · [Papermark](https://scrapemath.windseed.app/go/papermark?surface=github&placement=readme)
+- **Interactive Form Builder Calculator (MakeForms vs Typeform vs Jotform):** [Open Form Calc](https://scrapemath.windseed.app/form-math) · [MakeForms](https://scrapemath.windseed.app/go/makeforms?surface=github&placement=readme)
 - **Full 18-Tool Pricing Benchmark (CSV + Markdown):** [Public GitHub Gist](https://gist.github.com/WooodHead/3c933dbdd9f9a7cff2b0f734857822f7)
 - **Open-Source Data Rooms & Pitch Decks:** [Papermark vs Notion vs FuseBase (2026)](https://windseed.app/blog/papermark-vs-notion-fusebase-2026-data-room-pricing)
 - **Multi-Location Local SEO:** [Synup vs BrightLocal (2026)](https://windseed.app/blog/synup-vs-brightlocal-2026-local-seo-pricing)
